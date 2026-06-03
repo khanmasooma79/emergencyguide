@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "909775705759",
+    "project_id": "emergencyguide-1b7d1",
+    "storage_bucket": "emergencyguide-1b7d1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:909775705759:android:0fd287a87be78786b1f4aa",
+        "android_client_info": {
+          "package_name": "com.example.emergencyguide"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "909775705759-9gffi6elgdhnlf0m593rfd61otv4lvqe.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.emergencyguide",
+            "certificate_hash": "c04399f0e492d4b8106e7415b74752e2c8e96ce7"
+          }
+        },
+        {
+          "client_id": "909775705759-74b4i16cf61m40dn6jq2c6evhae1l857.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcCGkwFy7E8fYhQhIxbf2SP1hS5ffzVOw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "909775705759-74b4i16cf61m40dn6jq2c6evhae1l857.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

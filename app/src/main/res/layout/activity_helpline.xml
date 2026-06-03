@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Emergency Numbers"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#E53935"/>
+
+
+    <Button
+        android:id="@+id/btn1122"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Rescue 1122"
+        android:layout_marginTop="10dp"/>
+
+
+    <Button
+        android:id="@+id/btnEdhi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Edhi Ambulance 115"/>
+
+    <Button
+        android:id="@+id/btnChhipa"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Chhipa Ambulance 1020"/>
+
+    <Button
+        android:id="@+id/btnFire"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Fire Brigade 16"/>
+
+    <Button
+        android:id="@+id/btnHealth"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Health Helpline 1166"/>
+
+</LinearLayout>
