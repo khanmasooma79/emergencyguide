@@ -496,6 +496,17 @@ public class MainActivity extends AppCompatActivity {
             startActivity(intent);
 
         });
+        Button aiBtn = findViewById(R.id.aiBtn);
+
+        aiBtn.setOnClickListener(v -> {
+
+            Intent intent = new Intent(
+                    MainActivity.this,
+                    AIActivity.class);
+
+            startActivity(intent);
+
+        });
     }
     @Override
     public boolean onCreateOptionsMenu(Menu menu) {
@@ -566,4 +577,5 @@ public class MainActivity extends AppCompatActivity {
 
         return super.onOptionsItemSelected(item);
     }
+
 }

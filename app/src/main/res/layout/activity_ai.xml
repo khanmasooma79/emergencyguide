@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:id="@+id/titleTv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Emergency AI Assistant"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:gravity="center"
+        android:paddingBottom="20dp"/>
+
+    <EditText
+        android:id="@+id/questionEt"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Ask about emergency (burn, bleeding...)"
+        android:padding="12dp"
+        android:background="@android:drawable/edit_text"
+        android:inputType="text" />
+
+    <Button
+        android:id="@+id/askBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ask"
+        android:layout_marginTop="15dp"
+        android:backgroundTint="#1976D2"
+        android:textColor="#FFFFFF"/>
+
+    <TextView
+        android:id="@+id/answerTv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Answer will appear here..."
+        android:textSize="16sp"
+        android:textColor="#333333"
+        android:paddingTop="20dp"
+        android:lineSpacingExtra="6dp"/>
+
+</LinearLayout>
